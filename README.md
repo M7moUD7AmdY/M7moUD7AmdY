@@ -1,46 +1,25 @@
-<div align="center">
+# Hi, I'm Mahmoud Hamdi 👋
 
-# MAHMOUD HAMDI
+I'm a software developer focused on **embedded systems** and **C/C++**. I enjoy building practical projects, learning how hardware and software work together, and strengthening my foundations through hands-on work.
 
-### DEVELOPER PLAYER CARD
+### What I work with
 
-**EMBEDDED SYSTEMS · C/C++ · ARM**
+- **Languages:** C, C++, Python
+- **Embedded:** ARM / STM32, peripheral drivers, and LVGL GUI projects
+- **Tools and topics:** Linux, Git, Make, and CMake
 
-</div>
+### Featured projects
 
-| **OVR** | **POSITION** | **FOCUS** |
-|:---:|:---:|:---:|
-| **7/10** | Embedded Developer | C · C++ · STM32 |
+- [**STM32 C++ Drivers**](https://github.com/M7moUD7AmdY/ARM_DriversWithCPP) — reusable C++ drivers for STM32 peripherals, including GPIO, UART, I2C, SPI, ADC, timers, DMA, and more.
+- [**ARM Drivers**](https://github.com/M7moUD7AmdY/ARM_Drivers) — embedded driver work in C.
+- [**LVGL GUI**](https://github.com/M7moUD7AmdY/LVGL_GUI) — a graphical-interface project using LVGL.
+- [**Turtle Drawing Engine**](https://github.com/M7moUD7AmdY/CoreTech_CPP_FinalProject) — a C++ script-driven drawing engine that generates PPM images.
+- [**Standard & Programmer Calculator**](https://github.com/M7moUD7AmdY/Calculator-STD-Prog-) — basic calculator operations and binary, decimal, and hexadecimal conversions.
 
-*Portfolio-style rating for fun; it reflects the projects shown here, not a measured skill assessment.*
+### Learning and practice
 
-## Player stats
+I use [C++ training exercises](https://github.com/M7moUD7AmdY/CPP_Codes), [C++ examples](https://github.com/M7moUD7AmdY/CPP), [Python practice](https://github.com/M7moUD7AmdY/Python), and [Linux exercises](https://github.com/M7moUD7AmdY/Linux) to keep learning and improve my problem-solving skills.
 
-| Attribute | Rating |
-|:---|:---:|
-| C / C++ | 8/10 |
-| Embedded systems | 8/10 |
-| Python | 6/10 |
-| Linux | 6/10 |
-| Project building | 8/10 |
+### Explore
 
-## Career highlights
-
-| Position | Project |
-|:---|:---|
-| **STM32 C++** | [STM32 Peripheral Drivers](https://github.com/M7moUD7AmdY/ARM_DriversWithCPP) — reusable drivers for GPIO, UART, I2C, SPI, ADC, timers, DMA, and more. |
-| **Embedded C** | [ARM Drivers](https://github.com/M7moUD7AmdY/ARM_Drivers) — embedded driver work in C. |
-| **GUI** | [LVGL GUI](https://github.com/M7moUD7AmdY/LVGL_GUI) — graphical-interface project. |
-| **C++** | [Turtle Drawing Engine](https://github.com/M7moUD7AmdY/CoreTech_CPP_FinalProject) — reads drawing scripts and generates PPM images. |
-| **Calculator** | [Standard & Programmer Calculator](https://github.com/M7moUD7AmdY/Calculator-STD-Prog-) — arithmetic plus binary, decimal, and hexadecimal conversions. |
-
-## Training ground
-
-- [C++ training exercises](https://github.com/M7moUD7AmdY/CPP_Codes) · [C++ examples](https://github.com/M7moUD7AmdY/CPP)
-- [Python practice](https://github.com/M7moUD7AmdY/Python) · [Linux exercises](https://github.com/M7moUD7AmdY/Linux)
-
-<div align="center">
-
-[**Browse all repositories →**](https://github.com/M7moUD7AmdY?tab=repositories)
-
-</div>
+Browse [all my repositories](https://github.com/M7moUD7AmdY?tab=repositories) to see more of my work and learning projects.
